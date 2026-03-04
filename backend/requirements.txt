@@ -1,0 +1,9 @@
+Django>=4.2,<5.0
+django-cors-headers
+djangorestframework
+psycopg2-binary
+celery[redis]
+redis
+gunicorn
+django-environ
+python-dotenv

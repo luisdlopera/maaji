@@ -1,0 +1,29 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+backend/staticfiles/
+backend/media/
+.venv/
+venv/
+ENV/
+.env
+
+# JavaScript / Node / Next.js
+node_modules/
+.next/
+out/
+build/
+dist/
+.npm
+frontend/.env*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
